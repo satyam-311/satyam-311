@@ -1,4 +1,4 @@
-## Satyam Mishra
+## Satyam Mishra 🌿
 
 **AI/ML Engineer | LLM Systems | Production ML**
 
@@ -175,17 +175,6 @@ Kubernetes-based observability pipeline for real-time metrics collection, visual
 - LLM fine-tuning and domain adaptation
 - End-to-end ML system design with MLOps best practices
 - Generative AI applications with safety and explainability
-
----
-
-## Open Source & Learning
-
-- Agentic LangGraph Tutorials
-- LangGraph Playlist Repository
-- LangSmith Debugging Masterclass
-- Memory in LLMs using LangGraph
-- Complete LLM Fine-tuning Resources
-- PyTorch Deep Learning Materials
 
 ---
 

@@ -117,19 +117,19 @@ Privacy-focused monolithic RAG application for conversational retrieval over You
 <tr>
 <td width="50%">
 
-**MLOps End-to-End ML Pipeline**
+**Vehicle Insurance MLOps End-to-End ML Pipeline**
 
-Complete ML pipeline demonstrating industry-level data versioning, experiment tracking, and production deployment patterns.
+A production-ready machine learning and MLOps pipeline for vehicle insurance, covering the complete lifecycle from data ingestion and model training to cloud deployment.
 
-**Tech:** DVC • MLflow • AWS S3 • Python • scikit-learn • Jupyter
+**Tech:** Python • scikit-learn • MongoDB • AWS S3 • Docker • GitHub Actions • FastAPI
 
 **Highlights:**
-- End-to-end data pipeline from raw ingestion to deployment
-- Data versioning with DVC and AWS S3 for reproducible experiments
-- Experiment tracking with MLflow for hyperparameter tuning
-- Version control for data, code, and model artifacts
+- Complete ML workflow with data ingestion, validation, transformation, and model training
+- MongoDB and AWS S3 integration for data and artifact storage
+- Dockerized application with CI/CD deployment through GitHub Actions
+- Production-ready prediction pipeline deployable on AWS EC2
 
-[View Repository](https://github.com/satyam-311/mlops-understatnding-of-ml-pipeline-by-using-mlops-for-inndustry-level-hands-on-experience-)
+[View Repository](https://github.com/satyam-311/Vehicles-Insurance)
 
 </td>
 <td width="50%">
